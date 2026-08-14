@@ -10,7 +10,7 @@ summary: "Eine verblüffende Erzählung von Jesus enthält eine grundlegende Leb
 source: pfarrplaner
 source_id: "53@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Plan B\"."
-audio: audio.mp3
+audio: plan-b.mp3
 audio_duration: "16:21"
 legacy_id: 53
 events:
